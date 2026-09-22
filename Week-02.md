@@ -7,3 +7,6 @@ When someone goes through the website, I want things to be as simple as possible
 
 # User Testing #
 I showed the site to my roommate. She found navigation pretty easy and appreciated the different text sizes and how the hierarchy of texts made things more presentable. One thing she noticed was how big the pictures were though, and found them a little overwhelming to look at. So I searched up how to change the size of images on google, and implemented the proper size. I agree that it now looks more presentable and easier to look at.
+
+## Week 2 Homework ##
+[[github link](url)](https://github.com/et2882-stack/front-end-web/tree/main/week_02)
