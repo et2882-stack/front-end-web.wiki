@@ -10,3 +10,6 @@ The black background probably changed the meaning the most. It makes the page fe
 
 ### Git Hub Link to HW 
 [[hw link](url)](https://github.com/et2882-stack/front-end-web/tree/main/week_03)
+
+### Web surfing 
+[[MICO](url)](https://www.micotoronto.com/)
