@@ -6,5 +6,5 @@ I improved the responsive layout by adjusting the images to fit their containers
 Overall, this process taught me how CSS can respond to visitor interactions and different screen sizes. I learned how pseudo-classes, transitions, transforms, and animations can make a website more engaging. I also learned that these effects should have a purpose and that accessibility is important when designing interactive websites.
 
 ## Hw link
-[[presentation link](url)](https://www.figma.com/deck/gqji2ST23cAm1rjGFVZ9Es/FEW-Midterm?node-id=3-62&t=fNpwFYSpiDmUVXd3-1)
+[[presentation link](url)](https://www.figma.com/deck/gqji2ST23cAm1rjGFVZ9Es)
 [[week 5 hw](url)](https://github.com/et2882-stack/front-end-web/tree/main/week_05)
