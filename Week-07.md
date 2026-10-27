@@ -1,0 +1,6 @@
+## Field notes
+In my first JavaScript experiment, I learned how JavaScript can make a webpage interactive. I created a webpage with a title, a message, and a button. My goal was to make something change when a visitor clicked the button. I experimented with variables and used document.getElementById() to select elements on the page. I also learned about click events and how JavaScript can change text, colors, and other properties of a webpage.
+At first, my button did not work as expected, so I had to check my code and make sure my JavaScript file was connected correctly. This helped me understand that small mistakes can prevent a program from working. I discovered that HTML creates the structure of a webpage, CSS controls its appearance, and JavaScript adds interactivity. I would like to continue experimenting with hidden messages, changing backgrounds, and creating more interactive experiences for visitors.
+
+## Github link
+[Code](https://github.com/et2882-stack/front-end-web/tree/main/week_07)
