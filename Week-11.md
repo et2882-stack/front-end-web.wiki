@@ -12,3 +12,6 @@ I had some trouble getting the rating bars to display at the correct lengths and
 
 ### Link
 [Page](https://et2882-stack.github.io/front-end-web/week_11/index.html)
+
+### Final proposal
+[Presentation](https://www.figma.com/deck/gqji2ST23cAm1rjGFVZ9Es)
