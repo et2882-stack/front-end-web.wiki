@@ -1,6 +1,5 @@
 # Field notes
-For this project, I decided to make a small collection of four films that I really like: *10 Things I Hate About You*, *The Grand Budapest Hotel*, *From Up on Poppy Hill*, and *Akira*.
-I wanted the website to feel like a personal film diary rather than just a page showing statistics. For each movie, I included its poster, title, director, a short synopsis, and a comparison between my rating and its Letterboxd rating. I thought it would be interesting to see how my opinions compare to the ratings of other people.
+I wanted to make personal film diary. For each movie, I included its poster, title, director, a short synopsis, and a comparison between my rating and its Letterboxd rating. I thought it would be interesting to see how my opinions compare to the ratings of other people.
 I originally planned to keep all the movie information in a CSV file and have JavaScript load it into the website. However, I had quite a few problems getting the CSV to load properly, and I was spending more time trying to fix that than actually working on the website.
 In the end, I decided to scrap the CSV and put all the movie data directly into an array.
 
