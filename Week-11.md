@@ -2,14 +2,13 @@
 For this project, I decided to make a small collection of four films that I really like: *10 Things I Hate About You*, *The Grand Budapest Hotel*, *From Up on Poppy Hill*, and *Akira*.
 I wanted the website to feel like a personal film diary rather than just a page showing statistics. For each movie, I included its poster, title, director, a short synopsis, and a comparison between my rating and its Letterboxd rating. I thought it would be interesting to see how my opinions compare to the ratings of other people.
 I originally planned to keep all the movie information in a CSV file and have JavaScript load it into the website. However, I had quite a few problems getting the CSV to load properly, and I was spending more time trying to fix that than actually working on the website.
-In the end, I decided to scrap the CSV and put all the movie data directly into an array in my JavaScript file. This saved me a lot of time and made it easier to manage everything in one place. Each movie is stored as an object with its own information, including the title, year, director, synopsis, ratings and poster link.
+In the end, I decided to scrap the CSV and put all the movie data directly into an array.
+
 I used JavaScript to make the numbered buttons work. When someone clicks on a different number, the information on the page changes to show the selected movie. This meant I didn't have to make four separate pages.
 I also used JavaScript to calculate the rating bar lengths. Since the ratings are out of 5, I divided each rating by 5 and multiplied it by 100 to get a percentage. This makes it easier to compare the ratings visually.
-For the design, I went with a cream, beige and brown colour palette. I wanted it to have a slightly nostalgic feeling and look more like a personal collection than a typical website or data dashboard.
-The movie posters are an important part of the design because they make each section more recognisable. I also kept the layout fairly simple so the main focus would be on the films and the rating comparisons.
+For the design, I went with a cream, beige and brown color palette. I wanted it to have a slightly nostalgic feeling and look more like a personal collection than a typical website or data dashboard.
 The numbered buttons at the top let people move between the movies, and the rating bars make it easy to see the difference between my rating and the Letterboxd rating without having to compare the numbers on their own.
-I think my project mainly uses data as a portrait because it gives an idea of my personality and interests through the films I have chosen and the ratings I have given them. The selection of movies says something about the kind of films I enjoy.
-It also uses data as evidence because I am comparing my personal ratings with Letterboxd ratings. However, the numbers don't tell the whole story. Someone might give a film a lower rating but still really enjoy it for a particular reason. The data only shows part of my relationship with these films.
-The biggest problem I had was getting the CSV file to work. I initially thought using a CSV would be a good way to organise the information, but after struggling with it, I realised that putting the data into a JavaScript array was a much quicker solution for this project.
-I also had some trouble getting the rating bars to display at the correct lengths and making the overall layout fit the screen properly. I had to make a few changes to the CSS to get the background, spacing and layout closer to what I wanted.
-Through this project, I got more comfortable using JavaScript to change content on a webpage and learned how data can be turned into something interactive rather than just displayed in a table.
+I had some trouble getting the rating bars to display at the correct lengths and making the overall layout fit the screen properly. I had to make a few changes to the CSS to get the background, spacing and layout closer to what I wanted.
+
+### Link
+[Page](https://et2882-stack.github.io/front-end-web/week_11/index.html)
