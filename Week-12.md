@@ -8,5 +8,7 @@ I made a small webpage with three creature cards. Each creature has a name, a mo
 The cards use real HTML buttons, so they can be reached with Tab and activated with Enter or Space. The response paragraph uses `aria-live="polite"` so assistive technology can announce the new greeting.
 
 ## Link
+[link](https://et2882-stack.github.io/front-end-web/week_12/index.html)
 
 # Final Presentation
+[Presentation](https://www.figma.com/deck/gqji2ST23cAm1rjGFVZ9Es)
