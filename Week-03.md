@@ -9,7 +9,7 @@ The black background probably changed the meaning the most. It makes the page fe
 [![alt](url)](https://media.discordapp.net/attachments/787585798194331658/1554350679986806914/Screenshot_2026-09-29_at_12.34.22_AM.png?ex=6abc9160&is=6abb3fe0&hm=b9f9b48cde3afa6675ccf7aabec2c423e178286816998037a3aad0def8698f74&=&format=webp&quality=lossless)
 
 ### Git Hub Link to HW 
-[[hw link](url)](https://github.com/et2882-stack/front-end-web/tree/main/week_03)
+[hw link](https://et2882-stack.github.io/front-end-web/week_03/index.html)
 
 ### Web surfing 
 [[MICO](url)](https://www.micotoronto.com/)
