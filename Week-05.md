@@ -7,4 +7,4 @@ Overall, this process taught me how CSS can respond to visitor interactions and 
 
 ## Hw link
 [[presentation link](url)](https://www.figma.com/deck/gqji2ST23cAm1rjGFVZ9Es)
-[[week 5 hw](url)](https://github.com/et2882-stack/front-end-web/tree/main/week_05)
+[week 5 hw](https://et2882-stack.github.io/front-end-web/week_05/index.html)
