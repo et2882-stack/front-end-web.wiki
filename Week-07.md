@@ -3,4 +3,4 @@ In my first JavaScript experiment, I learned how JavaScript can make a webpage i
 At first, my button did not work as expected, so I had to check my code and make sure my JavaScript file was connected correctly. This helped me understand that small mistakes can prevent a program from working. I discovered that HTML creates the structure of a webpage, CSS controls its appearance, and JavaScript adds interactivity. I would like to continue experimenting with hidden messages, changing backgrounds, and creating more interactive experiences for visitors.
 
 ## Github link
-[Code](https://github.com/et2882-stack/front-end-web/tree/main/week_07)
+[Code](https://et2882-stack.github.io/front-end-web/week_07/index.html)
