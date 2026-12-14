@@ -10,4 +10,4 @@ Another addition was a feedback message that updates whenever the visitor genera
 Overall, this expansion helped me build on what I learned in class by connecting event listeners, form input, conditional statements, and DOM updates in one exercise. I realized that even a relatively simple webpage can become more interactive when visitors are given the ability to influence what happens rather than simply clicking predefined buttons.
 
 ### Link
-[assignment](https://github.com/et2882-stack/front-end-web/tree/main/week_09_exercise1)
+[assignment](https://et2882-stack.github.io/front-end-web/week_09/index.html)
