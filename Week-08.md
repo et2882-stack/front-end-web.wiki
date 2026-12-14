@@ -15,4 +15,4 @@ I created a variable called sum and initially set it to zero. Every time a new d
 ### 5. Styling the Dice
 I used CSS to style the dice and make them look like actual dice. I used Flexbox and CSS Grid to arrange the dice and their dots. The dice have a white background, black border, rounded corners, and a shadow. I used grid-template-columns and grid-template-rows to create a 3 × 3 grid for the dots. The .pip.dot selector makes the dots appear as black circles.
 
-[github](https://github.com/et2882-stack/front-end-web/tree/main/week_08)
+[github](https://et2882-stack.github.io/front-end-web/week_08/index.html)
