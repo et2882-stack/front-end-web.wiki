@@ -25,8 +25,14 @@ I also added a progress bar that updates as the song plays. It uses the audio's 
 I used JavaScript to load each application's HTML file when its desktop icon is clicked. I also used a Map called openWindows to keep track of open windows and prevent the same application from opening multiple times.
 Users can minimize windows to the dock, restore them by clicking their dock icon, or close them completely. I used z-index to make sure the most recently clicked window appears on top.
 
+## Presentation Link
+[Presentation](https://www.figma.com/deck/gqji2ST23cAm1rjGFVZ9Es)
+
 ## Published Site Link
 [Portfolio](https://et2882-stack.github.io/Retro-Portfolio/)
+
+## Github Repository Link
+[Github](https://github.com/et2882-stack/Retro-Portfolio)
 
 # Final Field Notes
 I learned a lot about how to bring my ideas as a designer to the web experience. Taking my ideas from figma to being able to develop those experiences for myself felt very satisfying. My favorite part about front end web definitely has to be the html aspect. I get to decide the structure of the site based on my sitemaps and wireframes. CSS will definitely be a more difficult aspect, sometimes my instructions for one element overwrites another, and it is a difficult problem to solve. 
