@@ -28,6 +28,6 @@ Users can minimize windows to the dock, restore them by clicking their dock icon
 ## Published Site Link
 [Portfolio](https://et2882-stack.github.io/Retro-Portfolio/)
 
-# Final Portfolio
+# Final Field Notes
 I learned a lot about how to bring my ideas as a designer to the web experience. Taking my ideas from figma to being able to develop those experiences for myself felt very satisfying. My favorite part about front end web definitely has to be the html aspect. I get to decide the structure of the site based on my sitemaps and wireframes. CSS will definitely be a more difficult aspect, sometimes my instructions for one element overwrites another, and it is a difficult problem to solve. 
 While learning javascript, I had fun using math for my final. using the posiiton of mouse to decide where the css would displaying each window was a fun method of bringing my site to life. Using CSV/JSON and APIs to communicate with information elsewhere and incorporate it into my websites was also a huge learning experience for me, and I'd love to apply to other web-design work in the future.
