@@ -3,8 +3,7 @@ While making my movie database, I explored how section, div, and article organiz
 I used Flexbox for my movie cards and movie-night timeline because I wanted the elements to be arranged in a row with consistent spacing. I used Grid for the featured movie and genres because I wanted more control over rows and columns.
 Working with both helped me understand that the layout method depends on the relationship between elements. Flexbox works well for arranging items in one direction, while Grid works well for creating a larger two-dimensional structure.
 ### Link to Code
-[[Code](url)](https://github.com/et2882-stack/front-end-web/tree/main/week_04)
-
+[Code](https://et2882-stack.github.io/front-end-web/week_04/index.html)
 ### Website I found
 [[link](url)](https://atmos.leeroy.ca/)
 
