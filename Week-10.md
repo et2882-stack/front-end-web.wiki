@@ -4,4 +4,4 @@ From the public APIs avaialabe on Github, https://github.com/public-apis/public-
 One challenge I encountered was understanding how API requests work and dealing with possible errors or unsupported media formats. I learned that websites need loading and error states when depending on external information. This experiment helped me understand how to turn data from another source into an interactive experience and gave me ideas for future projects using APIs.
 
 ### Homework link
-[github](https://github.com/et2882-stack/front-end-web/tree/main/week_10)
+[github](https://et2882-stack.github.io/front-end-web/week_10/index.html)
